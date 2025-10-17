@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HairFort+ | O Fim da Calvície Começa Aqui</title>
+  <style>
+    body { font-family: 'Poppins', sans-serif; margin: 0; background: #0d0d0d; color: #fff; scroll-behavior: smooth; }
+    header { background: linear-gradient(90deg, #000, #2b2b2b); padding: 60px 20px; text-align: center; overflow: hidden; }
+    header h1 { font-size: 2.6rem; color: #f9d342; animation: fadeInDown 1s ease; }
+    header p { color: #ddd; font-size: 1.2rem; animation: fadeIn 2s ease; }
+    section { padding: 50px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #f9d342; text-transform: uppercase; letter-spacing: 1px; animation: fadeInUp 1s ease; }
+    .cta { background: #f9d342; color: #000; font-weight: bold; padding: 15px 30px; text-decoration: none; border-radius: 8px; transition: 0.3s; display: inline-block; margin-top: 20px; animation: pulse 2s infinite; }
+    .cta:hover { background: #ffe65a; transform: scale(1.05); }
+    .benefits, .kits { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+    .card { background: #1a1a1a; padding: 20px; border-radius: 10px; box-shadow: 0 0 15px rgba(249, 211, 66, 0.2); text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 0 20px rgba(249, 211, 66, 0.4); }
+    .price { font-size: 1.8rem; color: #f9d342; font-weight: bold; }
+    .images { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px; }
+    .images img { width: 300px; border-radius: 12px; box-shadow: 0 0 15px rgba(249, 211, 66, 0.4); transition: transform 0.3s; opacity: 0; }
+    .images img:hover { transform: scale(1.05); }
+    blockquote { font-style: italic; border-left: 4px solid #f9d342; margin: 20px 0; padding-left: 15px; animation: fadeIn 2s ease; }
+    footer { text-align: center; padding: 30px; font-size: 0.9rem; color: #aaa; background: #000; }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pulse { 0%, 100% { box-shadow: 0 0 10px #f9d342; } 50% { box-shadow: 0 0 20px #f9d342; } }
+  </style>
+  <script>
+    document.addEventListener('scroll', function() {
+      const elements = document.querySelectorAll('.images img');
+      elements.forEach(img => {
+        const rect = img.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          img.style.opacity = 1;
+          img.style.transition = 'opacity 1s ease';
+        }
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <img src="https://cdn.pixabay.com/photo/2016/03/31/20/52/bottle-1293618_960_720.png" alt="Frasco HairFort+" width="200" style="margin-bottom:20px; animation: fadeIn 1.5s ease;">
+    <h1>🔥 HairFort+ — O Suplemento Masculino Que Faz o Cabelo Voltar a Crescer!</h1>
+    <p>Chega de entradas, falhas e vergonha. Recupere sua confiança com a força da ciência e da natureza.</p>
+    <a href="#kits" class="cta">QUERO MEU HAIRFORT+ AGORA</a>
+  </header>
+
+  <section>
+    <h2>⚙️ O QUE É O HAIRFORT+</h2>
+    <p>HairFort+ é o suplemento definitivo para homens que estão perdendo cabelo. Ele age diretamente na raiz do problema — bloqueando o DHT (hormônio da calvície), nutrindo o couro cabeludo e reativando o crescimento de novos fios fortes e grossos. Um aliado discreto, mas brutalmente eficaz.</p>
+  </section>
+
+  <section>
+    <h2>💪 BENEFÍCIOS QUE VOCÊ VAI SENTIR</h2>
+    <div class="benefits">
+      <div class="card">✅ Estimula o crescimento de novos fios</div>
+      <div class="card">✅ Reduz drasticamente a queda</div>
+      <div class="card">✅ Fortalece o cabelo da raiz às pontas</div>
+      <div class="card">✅ Espessa os fios e aumenta o volume</div>
+      <div class="card">✅ Melhora a autoestima e aparência</div>
+      <div class="card">✅ Resultados perceptíveis em 30 dias</div>
+    </div>
+
+    <div class="images">
+      <img src="https://cdn.pixabay.com/photo/2017/01/10/18/33/man-1979261_960_720.jpg" alt="Homem confiante com cabelo cheio">
+      <img src="https://cdn.pixabay.com/photo/2017/08/06/01/45/hair-2591218_960_720.jpg" alt="Resultado após uso do HairFort+">
+    </div>
+  </section>
+
+  <section>
+    <h2>🧪 FÓRMULA POTENTE</h2>
+    <p>Cada cápsula foi desenvolvida para entregar resultados visíveis. A combinação de ativos premium combate o DHT, fortalece a raiz e estimula o nascimento de novos fios.</p>
+    <ul>
+      <li><b>Saw Palmetto:</b> bloqueia o DHT e impede a miniaturização dos fios.</li>
+      <li><b>Biotina:</b> estimula o crescimento capilar acelerado.</li>
+      <li><b>Zinco:</b> regula oleosidade e previne inflamações no couro cabeludo.</li>
+      <li><b>Colágeno Hidrolisado:</b> dá estrutura e resistência aos fios.</li>
+      <li><b>Vitaminas D3 e E:</b> estimulam a regeneração celular.</li>
+      <li><b>Cisteína e Metionina:</b> aminoácidos essenciais para fios mais densos.</li>
+    </ul>
+
+    <div class="images">
+      <img src="https://cdn.pixabay.com/photo/2016/03/31/20/52/bottle-1293618_960_720.png" alt="Frasco HairFort+">
+      <img src="https://cdn.pixabay.com/photo/2017/03/02/12/41/supplements-2111527_960_720.jpg" alt="Cápsulas HairFort+">
+    </div>
+  </section>
+
+  <section>
+    <h2>💥 RESULTADOS REAIS</h2>
+    <div class="images">
+      <img src="https://cdn.pixabay.com/photo/2016/11/29/04/17/hair-1869118_960_720.jpg" alt="Antes do uso">
+      <img src="https://cdn.pixabay.com/photo/2017/08/06/01/45/hair-2591218_960_720.jpg" alt="Depois do uso">
+    </div>
+    <blockquote>“Em 2 meses, as entradas começaram a preencher! Me sinto 10 anos mais jovem.” — <b>Rafael, 37 anos</b></blockquote>
+    <blockquote>“Não acreditava até ver os resultados. O cabelo voltou, e a confiança também.” — <b>Henrique, 41 anos</b></blockquote>
+  </section>
+
+  <section id="kits">
+    <h2>💰 ESCOLHA SEU KIT</h2>
+    <div class="kits">
+      <div class="card">
+        <h3>Plano Teste</h3>
+        <p>1 Frasco | 30 dias</p>
+        <p class="price">R$ 129,90</p>
+        <a href="#checkout" class="cta">COMPRAR AGORA</a>
+      </div>
+      <div class="card">
+        <h3>Tratamento Completo</h3>
+        <p>3 Frascos | 90 dias</p>
+        <p class="price">R$ 329,90</p>
+        <p>+ Frete Grátis</p>
+        <a href="#checkout" class="cta">GARANTIR MEU KIT</a>
+      </div>
+      <div class="card">
+        <h3>Resultado Máximo</h3>
+        <p>6 Frascos | 180 dias</p>
+        <p class="price">R$ 599,90</p>
+        <p>+ Frete Grátis + Brinde Exclusivo</p>
+        <a href="#checkout" class="cta">EU QUERO RESULTADOS</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>🔒 GARANTIA TOTAL</h2>
+    <p>Use o HairFort+ por 30 dias. Se não sentir diferença real na queda e na força dos fios, devolvemos 100% do seu dinheiro. Sem perguntas, sem enrolação.</p>
+  </section>
+
+  <footer>
+    <p>HairFort+ © 2025 — Todos os direitos reservados. Produto notificado pela Anvisa (RDC 243/2018). Imagens ilustrativas.</p>
+  </footer>
+</body>
+</html>
